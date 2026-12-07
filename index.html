@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SOLIS — Timeless Streetwear & Modern Essentials</title>
+  <meta name="description" content="Elevated basics, architectural fits, and heavyweight streetwear crafted for everyday movement." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    <div class="container announcement-inner">
+      <p>
+        <span class="badge-amber">NEW DROP</span>
+        Free express shipping on orders over $75 · Autumn / Winter Essentials
+      </p>
+      <div class="announcement-links">
+        <a href="#arrivals">Shop New In</a>
+        <span aria-hidden="true">·</span>
+        <a href="#about">Our Craft</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#home" class="brand-logo" aria-label="SOLIS Home">
+        SOLIS<span class="brand-dot" aria-hidden="true"></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#collections" class="nav-link">Collections</a>
+        <a href="#arrivals" class="nav-link">New Arrivals</a>
+        <a href="#lookbook" class="nav-link">Lookbook</a>
+        <a href="#about" class="nav-link">About</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="openSearchBtn" aria-label="Search products" title="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+
+        <button class="icon-btn" id="wishlistHeaderBtn" aria-label="Wishlist" title="Wishlist">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="action-count" id="wishlistCount">0</span>
+        </button>
+
+        <button class="icon-btn bag-btn" id="openCartBtn" aria-label="Shopping bag" title="Shopping Bag">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="action-count accent" id="cartCount">0</span>
+        </button>
+
+        <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <a href="#home" class="mobile-nav-link">Home</a>
+      <a href="#collections" class="mobile-nav-link">Collections</a>
+      <a href="#arrivals" class="mobile-nav-link">New Arrivals</a>
+      <a href="#lookbook" class="mobile-nav-link">Lookbook</a>
+      <a href="#about" class="mobile-nav-link">About</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+      <div class="hero-watermark" aria-hidden="true">SOLIS</div>
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <span class="eyebrow">MODERN ESSENTIALS · COLLECTION 2026</span>
+          <h1 class="hero-title">
+            TIMELESS<br />
+            STREETWEAR<br />
+            <span class="text-highlight">COLLECTION</span>
+          </h1>
+          <p class="hero-subtitle">
+            Elevated basics, refined architectural fits, and heavyweight organic fabrics made for everyday movement.
+          </p>
+          <div class="hero-ctas">
+            <a href="#arrivals" class="btn btn-primary">
+              Shop Collection
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#lookbook" class="btn btn-outline">Explore Looks</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong>420 GSM</strong>
+              <span>Heavyweight Cotton</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <strong>4.9 ★</strong>
+              <span>12k+ Reviews</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <strong>100%</strong>
+              <span>Organic Fibers</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-image-frame">
+            <img src="assets/hero-editorial.jpg" alt="Two models wearing Solis minimalist streetwear in charcoal and warm sand" />
+            <div class="hero-floating-tag">
+              <span class="tag-dot"></span>
+              <div>
+                <strong>AW26 Capsule</strong>
+                <span>Limited Studio Run</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Cards Section -->
+    <section class="categories-section" id="collections">
+      <div class="container">
+        <div class="section-header-inline reveal">
+          <div>
+            <span class="eyebrow">CURATED CATEGORIES</span>
+            <h2 class="section-title">Shop By Silhouette</h2>
+          </div>
+          <a href="#arrivals" class="link-arrow">
+            View All Pieces
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+
+        <div class="category-grid">
+          <button class="category-card reveal" data-filter-target="hoodies">
+            <img src="assets/cat-hoodies.jpg" alt="Minimalist heavyweight hoodies" loading="lazy" />
+            <div class="category-overlay">
+              <span>Hoodies</span>
+              <span class="cat-arrow">→</span>
+            </div>
+          </button>
+
+          <button class="category-card reveal" data-filter-target="knitwear">
+            <img src="assets/cat-knitwear.jpg" alt="Ribbed knitwear sweaters" loading="lazy" />
+            <div class="category-overlay">
+              <span>Knitwear</span>
+              <span class="cat-arrow">→</span>
+            </div>
+          </button>
+
+          <button class="category-card reveal" data-filter-target="outerwear">
+            <img src="assets/cat-tees.jpg" alt="Heavyweight tees and overshirts" loading="lazy" />
+            <div class="category-overlay">
+              <span>Tees &amp; Layers</span>
+              <span class="cat-arrow">→</span>
+            </div>
+          </button>
+
+          <button class="category-card reveal" data-filter-target="accessories">
+            <img src="assets/cat-accessories.jpg" alt="Minimalist streetwear accessories" loading="lazy" />
+            <div class="category-overlay">
+              <span>Accessories</span>
+              <span class="cat-arrow">→</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dark Contrast Editorial Strip -->
+    <section class="contrast-strip">
+      <div class="container contrast-grid">
+        <div class="contrast-item reveal" data-filter-target="hoodies">
+          <img src="assets/prod-1.jpg" alt="Men's streetwear edit" loading="lazy" />
+          <div class="contrast-text">
+            <h3>MEN</h3>
+            <p>Elevated everyday essentials with structured drape.</p>
+            <a href="#arrivals" class="contrast-link">SHOP MEN →</a>
+          </div>
+        </div>
+
+        <div class="contrast-item reveal" data-filter-target="knitwear">
+          <img src="assets/prod-2.jpg" alt="Women's streetwear edit" loading="lazy" />
+          <div class="contrast-text">
+            <h3>WOMEN</h3>
+            <p>Effortless proportions designed for warm comfort.</p>
+            <a href="#arrivals" class="contrast-link">SHOP WOMEN →</a>
+          </div>
+        </div>
+
+        <div class="contrast-item reveal" data-filter-target="outerwear">
+          <img src="assets/prod-3.jpg" alt="Unisex capsule edit" loading="lazy" />
+          <div class="contrast-text">
+            <h3>CAPSULE</h3>
+            <p>Seasonless unisex layers built to pair seamlessly.</p>
+            <a href="#arrivals" class="contrast-link">SHOP CAPSULE →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- New Arrivals Product Grid -->
+    <section class="arrivals-section" id="arrivals">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <span class="eyebrow">NEW ARRIVALS</span>
+          <h2 class="section-title">Fresh Styles, Just In</h2>
+          <p class="section-subtitle">Discover the latest pieces designed for a modern, pared-back wardrobe.</p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Product categories">
+          <button class="filter-pill active" data-category="all" role="tab" aria-selected="true">All Pieces</button>
+          <button class="filter-pill" data-category="hoodies" role="tab" aria-selected="false">Hoodies</button>
+          <button class="filter-pill" data-category="outerwear" role="tab" aria-selected="false">Outerwear</button>
+          <button class="filter-pill" data-category="knitwear" role="tab" aria-selected="false">Knitwear</button>
+          <button class="filter-pill" data-category="accessories" role="tab" aria-selected="false">Accessories</button>
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+          <!-- Populated dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Mid-Page Editorial Banner -->
+    <section class="lookbook-section" id="lookbook">
+      <div class="container">
+        <div class="lookbook-card reveal">
+          <div class="lookbook-copy">
+            <span class="eyebrow">OUR COLLECTION</span>
+            <h2 class="lookbook-title">BUILT FOR EVERYDAY MOVEMENT</h2>
+            <p class="lookbook-desc">
+              Versatile silhouettes crafted in muted sand, dusty mauve, and deep charcoal tones—engineered to move with your lifestyle from morning studio sessions to late evenings.
+            </p>
+            <div class="lookbook-actions">
+              <a href="#arrivals" class="btn btn-primary">Explore Collection</a>
+              <span class="lookbook-note">Limited Autumn/Winter Run</span>
+            </div>
+          </div>
+          <div class="lookbook-media">
+            <img src="assets/banner-movement.jpg" alt="Editorial model wearing Solis knitwear and sweatshirt" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Value Propositions -->
+    <section class="values-section" id="about">
+      <div class="container values-grid">
+        <div class="value-item reveal">
+          <div class="value-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="1" y="3" width="15" height="13"></rect>
+              <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+              <circle cx="5.5" cy="18.5" r="2.5"></circle>
+              <circle cx="18.5" cy="18.5" r="2.5"></circle>
+            </svg>
+          </div>
+          <div>
+            <h3>Free Express Shipping</h3>
+            <p>Complimentary delivery on all orders over $75 worldwide.</p>
+          </div>
+        </div>
+
+        <div class="value-item reveal">
+          <div class="value-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="23 4 23 10 17 10"></polyline>
+              <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
+            </svg>
+          </div>
+          <div>
+            <h3>30-Day Easy Returns</h3>
+            <p>Hassle-free exchanges and returns within 30 days.</p>
+          </div>
+        </div>
+
+        <div class="value-item reveal">
+          <div class="value-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              <polyline points="9 12 11 14 15 10"></polyline>
+            </svg>
+          </div>
+          <div>
+            <h3>Quality Assured</h3>
+            <p>Pre-shrunk heavyweight fabrics tested for lasting structure.</p>
+          </div>
+        </div>
+
+        <div class="value-item reveal">
+          <div class="value-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+            </svg>
+          </div>
+          <div>
+            <h3>Secure Checkout</h3>
+            <p>100% encrypted payments with major cards &amp; wallets.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Strip -->
+    <section class="newsletter-section">
+      <div class="container">
+        <div class="newsletter-box reveal">
+          <div class="newsletter-copy">
+            <span class="eyebrow">JOIN OUR NEWSLETTER</span>
+            <h2>Early Access To Drops &amp; Private Edits</h2>
+            <p>Get notified first on limited releases, restocks, and seasonal lookbooks.</p>
+          </div>
+          <form class="newsletter-form" id="newsletterForm">
+            <input
+              type="email"
+              id="newsletterEmail"
+              placeholder="Enter your email address"
+              aria-label="Email address"
+              required
+            />
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand-logo footer-logo">
+          SOLIS<span class="brand-dot" aria-hidden="true"></span>
+        </a>
+        <p>Minimalist streetwear and everyday essentials crafted in warm neutral tones and heavyweight organic cotton.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <a href="#arrivals" data-footer-filter="all">All Arrivals</a>
+        <a href="#arrivals" data-footer-filter="hoodies">Hoodies</a>
+        <a href="#arrivals" data-footer-filter="outerwear">Outerwear</a>
+        <a href="#arrivals" data-footer-filter="knitwear">Knitwear</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Brand</h4>
+        <a href="#lookbook">Lookbook</a>
+        <a href="#about">Craft &amp; Quality</a>
+        <a href="#collections">Collections</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Support</h4>
+        <a href="#about">Shipping &amp; Delivery</a>
+        <a href="#about">30-Day Returns</a>
+        <a href="#newsletterForm">Contact Studio</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 SOLIS Studio. All rights reserved.</p>
+      <p>Designed with Warm Sand, Dusty Mauve, Amber &amp; Charcoal.</p>
+    </div>
+  </footer>
+
+  <!-- Shopping Bag Drawer -->
+  <div class="drawer-backdrop" id="cartBackdrop" aria-hidden="true"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping Bag" aria-hidden="true">
+    <div class="drawer-header">
+      <h2>Your Bag <span id="drawerCartCount">(0)</span></h2>
+      <button class="icon-btn" id="closeCartBtn" aria-label="Close bag">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+
+    <div class="shipping-progress">
+      <p id="shippingProgressText">Add $75.00 more for Free Express Shipping</p>
+      <div class="progress-track">
+        <div class="progress-fill" id="shippingProgressBar" style="width: 0%"></div>
+      </div>
+    </div>
+
+    <div class="drawer-body" id="cartItemsContainer">
+      <!-- Populated by script.js -->
+    </div>
+
+    <div class="drawer-footer">
+      <div class="subtotal-row">
+        <span>Subtotal</span>
+        <strong id="cartSubtotal">$0.00</strong>
+      </div>
+      <p class="tax-note">Taxes and shipping calculated at checkout.</p>
+      <button class="btn btn-primary btn-full" id="checkoutBtn">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Quick Search Modal -->
+  <div class="modal-backdrop" id="searchModal" aria-hidden="true">
+    <div class="search-modal-card" role="dialog" aria-modal="true" aria-label="Search Products">
+      <div class="search-input-row">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" id="searchInput" placeholder="Search hoodies, knitwear, overshirts..." autocomplete="off" />
+        <button class="icon-btn" id="closeSearchBtn" aria-label="Close search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
